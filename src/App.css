@@ -1,0 +1,10 @@
+/* Main layout styles are defined globally in index.css */
+.app-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex-grow: 1;
+}
